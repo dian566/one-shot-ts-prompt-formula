@@ -1,0 +1,1 @@
+{"bin":{"one-shot-ts-prompt-formula":"main.ts"},"description":"A reusable prompt formula that gets an AI coding agent to ship a clean, zero-bug TypeScript app in one pass.","engines":{"node":">=18"},"license":"MIT","name":"one-shot-ts-prompt-formula","scripts":{"formula":"node main.ts --out ./entry.txt","start":"node main.ts"},"type":"module","version":"1.0.0"}
